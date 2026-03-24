@@ -1,0 +1,14 @@
+  
+
+
+     
+ .button-linear-gradient{
+  background: linear-gradient(180.00deg ,rgba(164 ,188,70 ,1),rgba(132.8367919921875, 160.4375, 24.73410415649414, 1) 100%);
+ }
+ .hm{
+    box-shadow: 1px 1px 1px 2px gray;
+ }
+ .hm2{
+    box-shadow: 0 1rem 3rem rgb(0 0 0 / 18%);
+    /* box-shadow: 5px 10px 10px 15px gray; */
+ }

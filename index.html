@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment3</title>
+    <!-- tailwind css  cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- custom css  -->
+    <link rel="stylesheet" href="style.css">
+    <!-- fontawsome cdn  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- header section  -->
+    <header id="Home" class="bg-[#FFFBF0]  ">
+        <!-- Navbar  -->
+
+        <div class="fixed  w-full    ">
+            <nav class="flex justify-between items-center container  rounded-2xl mt-4  mx-auto  bg-gray-100 hm px-2  ">
+
+                <a href="#Home"><img src="./images/logo.png" alt="" class="w-[5%] rounded-2xl p-1"></a>
+
+                <ul class=" items-center font-semibold gap-6 hidden md:flex hover:cursor-pointer mr-2 ">
+                    <li class=" px-3 hover:bg-[#9eb73d] hover:py-2 hover:rounded-xl hover:text-white"><a
+                            href="#Home">Home</a></li>
+                    <li class=" px-3 hover:bg-[#9eb73d] hover:py-2 hover:rounded-xl hover:text-white"><a
+                            href="#about">About</a></li>
+                    <li class=" px-3 hover:bg-[#9eb73d] hover:py-2 hover:rounded-xl hover:text-white"><a
+                            href="#experience">Experience</a></li>
+                    <li class=" px-3 hover:bg-[#9eb73d] hover:py-2 hover:rounded-xl hover:text-white"><a
+                            href="#projects">Projects</a></li>
+                </ul>
+                <span class="block md:hidden "><i class="fa-solid fa-bars"></i></span>
+            </nav>
+        </div>
+
+
+        <!-- Banner  -->
+        <section class="min-h-[75vh] flex justify-between items-center gap-4 container mx-auto ">
+            <div class="hidden md:block mt-60">
+                <h2 class="text-[#FABE4C] text-[50px] md:leading-[75px] xl:leading-[35px]">Confidence in Every Season
+                </h2>
+                <h2 class="text-[#363958] text-[45px] font-medium">of Life</h2>
+                <p>Professional, modern, and designed to make a lasting impression wherever you go.</p>
+                
+
+                <a href="https://drive.google.com/file/d/1CCg7DAJ8_kj47znXqafXYA3JJwgZ3V1L/view?usp=drive_link"
+                    class="button-linear-gradient rounded-[10px] w-[170px] h-[60px] inline-flex items-center justify-center font-semibold text-white mt-3.5  hover:shadow-2xl hover:shadow-[#9eb73d]">
+                    <i class="fa-solid fa-cart-arrow-down mr-2"></i>
+                    Download CV
+                </a>
+
+            </div>
+
+            <img src="./images/model.png" alt="" class="w-100 mt-60">
+        </section>
+
+
+        <!-- png img  -->
+        <img src="./assets/icons/banner_dot.png" alt="" class="absolute top-0 left-[50%] ">
+
+
+    </header>
+
+    <!-- about section  -->
+    <section id="about" class="bg-white  container mx-auto my-[130px]">
+        <div class="grid md:grid-cols-2 gap-[30px]   ">
+            <img src="images/mystory.jpg" alt="" class="rounded-4xl  h-full order-2">
+
+            <div class="aboutconent order:1 md:order-3">
+                <div
+                    class="bg-[#9eb73d] py-3 flex justify-evenly  items-center h-[35%] mb-[30px] md:mb-[15px] rounded-[20px]">
+                    <h1 class="text-5xl md:text-3xl ml-8 font-bold text-white ">My Story</h1>
+                    <img src="./images/about_icon.png" alt="" class="w-[150px] py-2 rounded-full pr-5">
+                </div>
+
+                <h2 class="text-xl md:text-2xl lg:text-3xl font-bold">a little bit about S M Ibrahim
+                    Hossain</h2>
+                <br>
+                <p class="xl:text-[18px] lg:text-[16px] md:text-[14px]">This one-page story highlights the journey of S
+                    M Ibrahim Hossain. His path is shaped by curiosity, hard work, and a passion for learning new
+                    skills. Early on, he explored creativity through simple ideas and small projects.<br> Over time, he
+                    grew confident and started building meaningful work that reflects his vision. He believes in
+                    constant improvement and sharing knowledge with others. His story continues to evolve with
+                    dedication and purpose. </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- experience section  -->
+    <section id="experience" class=" mb-15 bg-[#FFFBF0] py-10 pt-20">
+        <div class="experience_container container mx-auto">
+
+            <h1 class="lg:text-5xl text-4xl  ml-8 font-bold text-center">Companies I've had worked</h1>
+            <div class="grid grid-cols-1 md:grid-cols-5  p-15 place-items-center  gap-12  ">
+                <img src="./images/clients/cachet.svg" alt=""
+                    class="w-[120px] hover:scale-125 transition-all duration-300 ease-in-out">
+                <img src="./images/clients/guitar-center.svg" alt=""
+                    class="w-[120px] hover:scale-125 transition-all duration-300 ease-in-out">
+                <img src="./images/clients/tokico.svg" alt=""
+                    class="w-[120px] hover:scale-125 transition-all duration-300 ease-in-out">
+                <img src="./images/clients/shopify.svg" alt=""
+                    class="w-[120px] hover:scale-125 transition-all duration-300 ease-in-out">
+                <img src="./images/clients/profil-rejser.svg" alt=""
+                    class="w-[120px] hover:scale-125 transition-all duration-300 ease-in-out">
+            </div>
+        </div>
+
+
+
+    </section>
+
+    <!-- projects section  -->
+    <section id="projects" class="mb-20 bg-white py-10">
+
+        <div class="grid  grid-cols-5 container mx-auto mb-20  ">
+            <div class="md:col-span-2 col-span-0 "></div>
+            <div
+                class="md:col-span-3 col-span-5 bg-[#9eb73d] grid grid-cols-2 items-center justify-items-center   rounded-[20px] ">
+
+                <img src="./images/project.jpg" alt="" class="w-[150px] h-[150px] py-2 rounded-full  ">
+                <h1 class="text-4xl md:text-3xl ml-8 font-bold text-white mr-[40%] md:mr-[94%]">Projects</h1>
+            </div>
+        </div>
+        <div class=" container mx-auto  ">
+            <div class="cardbox grid grid-cols-1 md:grid-cols-3 md:gap-8 gap-24">
+                <!-- card 1 -->
+                <div class="card h-[90%]  p-16   hm2 rounded-2xl hover:border-[#9eb73d] hover:border-2 ">
+
+                    <h1 class=" text-4xl   font-bold py-[20px] mb-[60px] ">Zoik agency</h1>
+                    <img src="images/zoik.jpg" alt=""
+                        class="rounded-2xl h-full w-[90%] object-cover transform rotate-16 transition-all duration-300 hover:scale-125 hover:rotate-0  hover:translate-y-6" />
+                </div>
+                <!-- card 2 -->
+                <div class="card h-[90%]  p-16   hm2 rounded-2xl hover:border-[#9eb73d] hover:border-2 ">
+
+                    <h1 class=" text-4xl   font-bold py-[20px] mb-[60px] ">Zoik agency</h1>
+                    <img src="images/watch.jpg" alt=""
+                        class="rounded-2xl h-full w-[90%] object-cover transform rotate-16 transition-all duration-300 hover:scale-125 hover:rotate-0  hover:translate-y-6" />
+                </div>
+                <!-- card 3 -->
+                <div class="card h-[90%]  p-16   hm2 rounded-2xl hover:border-[#9eb73d] hover:border-2 ">
+
+                    <h1 class=" text-4xl   font-bold py-[20px] mb-[60px] ">Zoik agency</h1>
+                    <img src="images/polo.jpg" alt=""
+                        class="rounded-2xl h-full w-[90%] object-cover transform rotate-16 transition-all duration-300 hover:scale-125 hover:rotate-0  hover:translate-y-6" />
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- footer section  -->
+    <footer class="border-2 border-[#872BFF30]  bg-[#FFFBF0] pb-[2%]">
+        <div id="footer " class=" py-4 px-[120px]"></div>
+        <div id=" " class=" flex container mx-auto justify-between items-center">
+            <div class="footer-text">
+                <p class="text-[16px] text-[#5B5757]">© 2026 , S M Ibrahim Hossain - All Right Reserved</p>
+            </div>
+            <div class="flex">
+                <div class="pl-[30px]">
+                    <a href="https://www.facebook.com/"><img src="images/icon-fb.png" alt=""> </a>
+                </div>
+                <div class="pl-[30px]">
+                    <a href="https://github.com/"><img src="images/icon-github.png" alt=""> </a>
+                </div>
+                <div class="pl-[30px]">
+                    <a href="https://www.instagram.com/?hl=en"><img src="images/icon-instagram.png" alt=""> </a>
+                </div>
+
+
+            </div>
+        </div>
+        </div>
+
+
+    </footer>
+
+
+
+
+
+</body>
+
+</html>
